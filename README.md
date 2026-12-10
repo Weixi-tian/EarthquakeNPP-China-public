@@ -1,4 +1,4 @@
-# EarthquakeNPP-China-public
+# EarthquakeNPP-China
 This release supports the reproducibility of the study 'Can Seismological Knowledge Improve Neural Spatiotemporal Point Processes for Earthquake Forecasting?'
 
 We forked the EarthquakeNPP from https://github.com/ss15859/EarthquakeNPP and add a new dataset in southwest China.
